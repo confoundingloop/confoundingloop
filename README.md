@@ -18,8 +18,8 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Jacob%20Eli%20Jimenez&fontColor=ffffff&fontSize=46&fontAlignY=34&desc=Master%20Data%20Governance%20%C2%B7%20Regulatory%20Compliance%20%C2%B7%20Lean%20Six%20Sigma%20&descAlignY=54&descSize=14"
-  alt="Jacob Eli Jimenez — Regulatory Compliance, Master Data Governance, and Lean Six Sigma Expert"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Jacob%20Eli%20Jimenez&fontColor=ffffff&fontSize=46&fontAlignY=34&desc=%20Lean%20Six%20Sigma%20&descAlignY=54&descSize=14"
+  alt="Jacob Eli Jimenez — Lean Six Sigma Expert"
 />
 <br/>
 <samp>
@@ -38,7 +38,7 @@
 
 ## Hi folks
 
-I work at the intersection of data governance, regulatory compliance, and process improvement. Over the years, I’ve developed deep experience with Lean Six Sigma and with translating complex requirements into practical governance practices that teams can actually use.
+I work at the intersection of internal controls and process improvement. Over the years, I’ve developed deep experience with Lean Six Sigma and with translating complex requirements into practical governance practices that teams can actually use.
 
 What I enjoy most is understanding how people, processes, data, and controls fit together, then finding ways to make them work better. That might mean improving quality, strengthening compliance oversight, simplifying a process, or helping cross functional teams turn requirements on paper into something that works in practice.
 
