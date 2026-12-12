@@ -92,8 +92,8 @@ I work at the intersection of quality management, governance, and continuous imp
   </li>
   <li>
     <p>Earned multiple Lean Six Sigma certifications over about five years
-    at Genpact, a renowned Global Consulting firm, by successfully leading
-    process improvement initiatives that delivered measurable business
+    at Genpact, a Fortune 500 Consulting firm, by successfully leading
+    process improvement projects that delivered positive business
     results.</p>
   </li>
 </ol>
