@@ -38,12 +38,11 @@
 
 ## Hi folks
 
-I work at the intersection of internal controls and process improvement. Over the years, I’ve developed deep experience with lean six sigma and with translating complex requirements into practical governance practices that teams can actually use.
+I work at the intersection of quality management, governance, and continuous improvement. Over the years, I’ve developed deep experience in lean six sigma translating complex requirements into practical ways of working.
 
-What I enjoy most is understanding how people, processes, data, and controls fit together, then finding ways to make them work better. That might mean improving quality, strengthening compliance oversight, simplifying a process, or helping cross functional teams turn requirements on paper into something that works in practice.
+What I enjoy most is understanding how people, processes, data, and controls fit together, then finding ways to make them work better. That might mean improving quality, strengthening controls, designing scalable processes, or helping teams turn requirements on paper into something that works in operational practice.
 
-I tend to be methodical in how I approach problems and collaborative in how I solve them. My goal is usually the same, build clearer, more scalable ways of working that reduce risk, strengthen controls, and help the business operate more effectively.
-
+I tend to be methodical in how I approach problems and collaborative in how I solve them. My goal is usually the same: build clearer, more reliable, and more scalable ways of working that improve quality, reduce risk, and help the business operate more effectively.
 
 <div align="center">
 
